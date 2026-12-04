@@ -1,192 +1,159 @@
 <div align="center">
 
-# 🎄 ADVENT OF CYBER 2026 🎄
-### `127.0.0.1 Alone`
+<img src="assets/banner.svg" alt="Advent of Cyber 2026 - 127.0.0.1 Alone" width="100%"/>
 
-**24 Days. 24 Challenges. One Cybersecurity Journey.**
+<br/>
 
-<img src="https://img.shields.io/badge/TryHackMe-Advent%20of%20Cyber%202026-red?style=for-the-badge&logo=tryhackme&logoColor=white" />
-<img src="https://img.shields.io/badge/Challenges-24-green?style=for-the-badge&logo=target&logoColor=white" />
-<img src="https://img.shields.io/badge/Status-In%20Progress-orange?style=for-the-badge" />
+<img src="https://img.shields.io/badge/TryHackMe-Advent%20of%20Cyber%202026-C8102E?style=for-the-badge&logo=tryhackme&logoColor=white"/>
+<img src="https://img.shields.io/badge/Challenges-24-165B33?style=for-the-badge"/>
+<img src="https://img.shields.io/badge/Side%20Quest-Cypher%20Creek-1A4A72?style=for-the-badge"/>
+<img src="https://img.shields.io/badge/Status-In%20Progress-F4C430?style=for-the-badge&labelColor=2b1a00"/>
 
-<br>
+<br/><br/>
 
-❄️ 🎅 🎁 ☃️ 🎄 ☃️ 🎁 🎅 ❄️
+**24 days. 24 challenges. One cybersecurity journey.**
 
-*A Christmas season filled with cybersecurity challenges, hands-on learning, and a little digital mischief.*
+*A Christmas season of hands-on challenges, deep learning, and a little digital mischief.*
 
-<br>
-
-[TryHackMe Event](https://tryhackme.com/adventofcyber26) • [My Write-ups](#-daily-challenge-tracker) • [Cypher Creek](#-cypher-creek)
+[**TryHackMe Event**](https://tryhackme.com/adventofcyber26)  &nbsp;|&nbsp;  [**Advent Calendar**](#-the-advent-calendar)  &nbsp;|&nbsp;  [**Write-ups**](#-daily-challenge-tracker)  &nbsp;|&nbsp;  [**Cypher Creek**](#-cypher-creek--the-side-quest)
 
 </div>
 
----
+<img src="assets/divider.svg" width="100%"/>
 
-## 🎅 About This Repository
+## About This Repository
 
-Welcome to my **Advent of Cyber 2026** journey!
+Welcome to my **Advent of Cyber 2026** journey.
 
-Every December, [TryHackMe](https://tryhackme.com/) brings the cybersecurity community together through its annual Advent of Cyber event, featuring 24 days of hands-on cybersecurity challenges.
+Every December, [TryHackMe](https://tryhackme.com/) brings the community together for 24 days of hands-on cybersecurity challenges. This year the adventure takes us to **Wareville**, where an unexpected Christmas mystery unfolds.
 
-This year, the adventure takes us into **Wareville**, where an unexpected Christmas mystery unfolds.
+This repository documents that journey: exploring different security domains, solving the daily challenges, and building practical knowledge along the way. It isn't just about finishing rooms. It's about understanding the concepts, the techniques and the methodology, and learning something new every day.
 
-Through this repository, I'm documenting my journey, exploring different cybersecurity domains, solving daily challenges, and building practical knowledge along the way.
+> **Objectives**
+>
+> - Complete all 24 daily Advent of Cyber challenges
+> - Explore different domains of cybersecurity through practical exercises
+> - Understand the tools, techniques and methodologies behind each challenge
+> - Keep a detailed technical write-up for every completed room
+> - Strengthen my practical cybersecurity knowledge
+> - Finish the additional Cypher Creek challenges
 
-This isn't just about completing rooms. It's about understanding the concepts, exploring the techniques, documenting the methodology, and learning something new every day.
+<img src="assets/divider.svg" width="100%"/>
 
-### 🎯 Objectives
+## The Advent Calendar
 
-- Complete all 24 daily Advent of Cyber challenges.
-- Explore different domains of cybersecurity through practical exercises.
-- Understand the tools, techniques, and methodologies used in each challenge.
-- Maintain detailed technical write-ups for every completed room.
-- Strengthen my practical cybersecurity knowledge.
-- Explore the additional Cypher Creek challenges.
+<div align="center">
+<img src="assets/calendar.svg" alt="Advent calendar progress" width="100%"/>
+</div>
 
----
+<img src="assets/divider.svg" width="100%"/>
 
-## 🎄 Daily Challenge Tracker
-
-**The countdown has begun!**
-
-Track my progress through all 24 days of Advent of Cyber 2026.
+## Daily Challenge Tracker
 
 | Day | Challenge | Domain | Status | Write-up |
 |:---:|---|---|:---:|:---:|
-| 01 | Operating Systems | Fundamentals | 🟢 | Coming Soon |
-| 02 | Password Security | Authentication | 🟢 | Coming Soon |
-| 03 | Phishing Awareness | Social Engineering | 🟡 | Coming Soon |
-| 04 | Linux | Operating Systems | ⬜ | — |
-| 05 | OSINT | Intelligence Gathering | ⬜ | — |
-| 06 | AI Fundamentals | Artificial Intelligence | ⬜ | — |
-| 07 | Web Fundamentals | Web Security | ⬜ | — |
-| 08 | Web Security | Application Security | ⬜ | — |
-| 09 | Web Security | Application Security | ⬜ | — |
-| 10 | Web Security | Application Security | ⬜ | — |
-| 11 | AI Security | AI Security | ⬜ | — |
-| 12 | Web Security | Application Security | ⬜ | — |
-| 13 | Blue Team | Defensive Security | ⬜ | — |
-| 14 | Malware Awareness | Malware Analysis | ⬜ | — |
-| 15 | Network Traffic Analysis | Network Security | ⬜ | — |
-| 16 | Log Analysis | Blue Team | ⬜ | — |
-| 17 | Digital Forensics | DFIR | ⬜ | — |
-| 18 | Blue Team | Defensive Security | ⬜ | — |
-| 19 | Offensive Fundamentals | Red Team | ⬜ | — |
-| 20 | Enumeration | Reconnaissance | ⬜ | — |
-| 21 | Privilege Escalation | Linux / Windows Security | ⬜ | — |
-| 22 | AI Security | AI Security | ⬜ | — |
-| 23 | Cloud Security | Cloud | ⬜ | — |
-| 24 | Capstone | Cybersecurity | ⬜ | — |
+| **01** | Operating Systems | Fundamentals | ![](https://img.shields.io/badge/-Completed-165B33?style=flat-square) | Coming soon |
+| **02** | Password Security | Authentication | ![](https://img.shields.io/badge/-Completed-165B33?style=flat-square) | Coming soon |
+| **03** | Phishing Awareness | Social Engineering | ![](https://img.shields.io/badge/-In%20Progress-D9A21B?style=flat-square) | Coming soon |
+| **04** | Linux | Operating Systems | ![](https://img.shields.io/badge/-Locked-9B1C2C?style=flat-square) | — |
+| **05** | OSINT | Intelligence Gathering | ![](https://img.shields.io/badge/-Locked-9B1C2C?style=flat-square) | — |
+| **06** | AI Fundamentals | Artificial Intelligence | ![](https://img.shields.io/badge/-Locked-9B1C2C?style=flat-square) | — |
+| **07** | Web Fundamentals | Web Security | ![](https://img.shields.io/badge/-Locked-9B1C2C?style=flat-square) | — |
+| **08** | Web Security | Application Security | ![](https://img.shields.io/badge/-Locked-9B1C2C?style=flat-square) | — |
+| **09** | Web Security | Application Security | ![](https://img.shields.io/badge/-Locked-9B1C2C?style=flat-square) | — |
+| **10** | Web Security | Application Security | ![](https://img.shields.io/badge/-Locked-9B1C2C?style=flat-square) | — |
+| **11** | AI Security | AI Security | ![](https://img.shields.io/badge/-Locked-9B1C2C?style=flat-square) | — |
+| **12** | Web Security | Application Security | ![](https://img.shields.io/badge/-Locked-9B1C2C?style=flat-square) | — |
+| **13** | Blue Team | Defensive Security | ![](https://img.shields.io/badge/-Locked-9B1C2C?style=flat-square) | — |
+| **14** | Malware Awareness | Malware Analysis | ![](https://img.shields.io/badge/-Locked-9B1C2C?style=flat-square) | — |
+| **15** | Network Traffic Analysis | Network Security | ![](https://img.shields.io/badge/-Locked-9B1C2C?style=flat-square) | — |
+| **16** | Log Analysis | Blue Team | ![](https://img.shields.io/badge/-Locked-9B1C2C?style=flat-square) | — |
+| **17** | Digital Forensics | DFIR | ![](https://img.shields.io/badge/-Locked-9B1C2C?style=flat-square) | — |
+| **18** | Blue Team | Defensive Security | ![](https://img.shields.io/badge/-Locked-9B1C2C?style=flat-square) | — |
+| **19** | Offensive Fundamentals | Red Team | ![](https://img.shields.io/badge/-Locked-9B1C2C?style=flat-square) | — |
+| **20** | Enumeration | Reconnaissance | ![](https://img.shields.io/badge/-Locked-9B1C2C?style=flat-square) | — |
+| **21** | Privilege Escalation | Linux / Windows Security | ![](https://img.shields.io/badge/-Locked-9B1C2C?style=flat-square) | — |
+| **22** | AI Security | AI Security | ![](https://img.shields.io/badge/-Locked-9B1C2C?style=flat-square) | — |
+| **23** | Cloud Security | Cloud | ![](https://img.shields.io/badge/-Locked-9B1C2C?style=flat-square) | — |
+| **24** | Capstone | Cybersecurity | ![](https://img.shields.io/badge/-Locked-9B1C2C?style=flat-square) | — |
 
-**Legend:**
+*Write-up links are added as each challenge is completed.*
 
-- 🟢 Completed
-- 🟡 In Progress
-- ⬜ Not Started
+<img src="assets/divider.svg" width="100%"/>
 
-*Write-up links will be added as each challenge is completed.*
+## What's Inside
 
----
-
-## 🧑‍💻 What's Inside?
-
-Each daily challenge will have its own dedicated folder containing a technical write-up.
-
-My documentation will focus on:
+Each daily challenge gets its own folder with a technical write-up covering:
 
 | Section | Description |
 |---|---|
-| 📌 Overview | Introduction to the challenge |
-| 🎯 Learning Objectives | What the challenge aims to teach |
-| 📚 Concepts | Technical concepts explained |
-| 🔍 Methodology | My approach and investigation process |
-| 🛠️ Tools Used | Tools and their applications |
-| 💻 Commands | Important commands with explanations |
-| 🧩 Solution | Challenge-solving process |
-| 💡 Key Takeaways | Important lessons learned |
-| 🔗 References | Additional learning resources |
+| **Overview** | Introduction to the challenge |
+| **Learning Objectives** | What the challenge aims to teach |
+| **Concepts** | Technical concepts explained |
+| **Methodology** | My approach and investigation process |
+| **Tools Used** | Tools and their applications |
+| **Commands** | Important commands with explanations |
+| **Solution** | The challenge-solving process |
+| **Key Takeaways** | Important lessons learned |
+| **References** | Additional learning resources |
 
-The goal is to make these write-ups useful not only for documenting my progress but also for anyone interested in learning cybersecurity.
+The goal is for these write-ups to document my progress and also help anyone else learning cybersecurity.
 
----
+<img src="assets/divider.svg" width="100%"/>
 
-## 🏔️ Cypher Creek — The Side Quest
+## Cypher Creek: The Side Quest
 
-The Christmas adventure doesn't end with the 24 daily challenges!
+<div align="center">
+<img src="assets/cypher-creek.svg" alt="Cypher Creek" width="100%"/>
+</div>
 
-**Cypher Creek** introduces an additional set of 10 challenges with a separate storyline.
+<br/>
 
-I'll be documenting this adventure separately.
+The adventure doesn't end with the 24 daily challenges. **Cypher Creek** adds 10 extra challenges with a separate storyline, documented separately here.
 
 | Challenge | Status | Write-up |
 |:---:|:---:|:---:|
-| 01 | ⬜ | Coming Soon |
-| 02 | ⬜ | Coming Soon |
-| 03 | ⬜ | Coming Soon |
-| 04 | ⬜ | Coming Soon |
-| 05 | ⬜ | Coming Soon |
-| 06 | ⬜ | Coming Soon |
-| 07 | ⬜ | Coming Soon |
-| 08 | ⬜ | Coming Soon |
-| 09 | ⬜ | Coming Soon |
-| 10 | ⬜ | Coming Soon |
+| **01** | ![](https://img.shields.io/badge/-Locked-9B1C2C?style=flat-square) | Coming soon |
+| **02** | ![](https://img.shields.io/badge/-Locked-9B1C2C?style=flat-square) | Coming soon |
+| **03** | ![](https://img.shields.io/badge/-Locked-9B1C2C?style=flat-square) | Coming soon |
+| **04** | ![](https://img.shields.io/badge/-Locked-9B1C2C?style=flat-square) | Coming soon |
+| **05** | ![](https://img.shields.io/badge/-Locked-9B1C2C?style=flat-square) | Coming soon |
+| **06** | ![](https://img.shields.io/badge/-Locked-9B1C2C?style=flat-square) | Coming soon |
+| **07** | ![](https://img.shields.io/badge/-Locked-9B1C2C?style=flat-square) | Coming soon |
+| **08** | ![](https://img.shields.io/badge/-Locked-9B1C2C?style=flat-square) | Coming soon |
+| **09** | ![](https://img.shields.io/badge/-Locked-9B1C2C?style=flat-square) | Coming soon |
+| **10** | ![](https://img.shields.io/badge/-Locked-9B1C2C?style=flat-square) | Coming soon |
 
----
+<img src="assets/divider.svg" width="100%"/>
 
-## 🧰 Tools & Technologies
+## Tools & Technologies
 
-Some of the tools and technologies I may explore throughout this journey:
+| Area | Tools |
+|---|---|
+| **Operating Systems** | Linux, Windows |
+| **Network Analysis** | Wireshark |
+| **Web Security** | Burp Suite |
+| **Reconnaissance** | OSINT tools |
+| **Digital Forensics** | Investigation and analysis tools |
+| **Scripting** | Python, Bash |
+| **AI Security** | LLM security concepts and techniques |
 
-- **Operating Systems:** Linux, Windows
-- **Network Analysis:** Wireshark
-- **Web Security:** Burp Suite
-- **Reconnaissance:** OSINT tools
-- **Digital Forensics:** Investigation and analysis tools
-- **Scripting:** Python, Bash
-- **AI Security:** LLM security concepts and techniques
+*This list will evolve as I meet new tools along the way.*
 
-*The list will evolve as I encounter new tools throughout the challenges.*
+## A Note on Learning & Documentation
 
----
+This repository is my personal technical learning journal, documenting my own approach, observations, findings and understanding of each challenge. All write-ups represent my learning experience. TryHackMe challenge materials and intellectual property belong to their respective owners.
 
-## 🎁 A Note on Learning & Documentation
-
-Every challenge is an opportunity to learn something new.
-
-I'm maintaining this repository as a personal technical learning journal, documenting my own approach, observations, findings, and understanding of the challenges.
-
-All write-ups represent my learning experience. TryHackMe challenge materials and intellectual property belong to their respective owners.
-
----
-
-## 🌟 The Mission
+<img src="assets/divider.svg" width="100%"/>
 
 <div align="center">
 
-### 24 DAYS. 24 CHALLENGES. ENDLESS LEARNING.
+<a href="https://tryhackme.com/adventofcyber26"><img src="assets/footer.svg" alt="Happy Hacking and Merry Christmas" width="100%"/></a>
 
-🎄 Learn something new.  
-🔍 Investigate something unfamiliar.  
-💻 Solve something challenging.  
-🚀 Become a better cybersecurity professional.
+<br/>
 
-**Let's make this Christmas a little more cyber!**
+[![Join the Adventure](https://img.shields.io/badge/Join%20the%20Adventure-TryHackMe-C8102E?style=for-the-badge&logo=tryhackme&logoColor=white)](https://tryhackme.com/adventofcyber26)
 
-❄️ 🎅 🎁 ☃️ 🎄 ☃️ 🎁 🎅 ❄️
-
-<br>
-
-[![TryHackMe](https://img.shields.io/badge/Join%20the%20Adventure-TryHackMe-red?style=for-the-badge&logo=tryhackme)](https://tryhackme.com/adventofcyber26)
-
-**Happy Hacking & Merry Christmas! 🎄**
-
-</div>
-
----
-
-<div align="center">
-
-*Maintained with ❤️, curiosity, and a little Christmas spirit.*
+<sub>Maintained with curiosity and a little Christmas spirit.</sub>
 
 </div>
