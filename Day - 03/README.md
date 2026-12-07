@@ -1,5 +1,5 @@
 <p align="center">
-  <img src="../assets/banner.png" alt="Advent of Cyber 2026 Banner" width="100%">
+  <img src="../assets/banner.svg" alt="Advent of Cyber 2026 Banner" width="100%">
 </p>
 
 <h1 align="center">🎄 Advent of Cyber 2026 – Day 03</h1>
@@ -143,7 +143,7 @@ This demonstrated how a carefully designed phishing campaign can influence an en
 ### Screenshot – Phishing Challenge Introduction
 
 <p align="center">
-  <img src="../assets/day-03/01-phishing-challenge-intro.png" alt="Wareville Security Phishing Challenge Introduction" width="100%">
+  <img src="assets/01-phishing-challenge-intro.png" alt="Wareville Security Phishing Challenge Introduction" width="100%">
   <br>
   <i>Introduction to the Wareville phishing investigation.</i>
 </p>
@@ -410,7 +410,7 @@ The decision must be based on the sender, domain, link destination, and context.
 ### Screenshot – Wareville Inbox Investigation
 
 <p align="center">
-  <img src="../assets/day-03/02-wareville-inbox-email-11.png" alt="Wareville Inbox Email Investigation" width="100%">
+  <img src="assets/02-wareville-inbox-email-11.png" alt="Wareville Inbox Email Investigation" width="100%">
   <br>
   <i>Analysing the Wareville inbox. The screenshot captures the final email in the 11-message sequence.</i>
 </p>
@@ -506,7 +506,7 @@ THM{wareville_mcskidy_last_line_of_defense}
 ### Screenshot – Challenge Completion
 
 <p align="center">
-  <img src="../assets/day-03/03-day-03-completion-flag.png" alt="Day 03 Final Challenge Flag" width="100%">
+  <img src="assets/03-day-03-completion-flag.png" alt="Day 03 Final Challenge Flag" width="100%">
   <br>
   <i>Successful completion of the Day 03 challenge.</i>
 </p>
