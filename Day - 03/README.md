@@ -1,5 +1,5 @@
 <p align="center">
-  <img src="../assets/banner.svg" alt="Advent of Cyber 2026 Banner" width="100%">
+  <img src="assets/banner.svg" alt="Advent of Cyber 2026 Banner" width="100%">
 </p>
 
 <h1 align="center">🎄 Advent of Cyber 2026 – Day 03</h1>
