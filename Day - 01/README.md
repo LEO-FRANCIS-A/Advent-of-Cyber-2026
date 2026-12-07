@@ -114,7 +114,7 @@ I didn't disable anything immediately because administrative membership alone wa
 
 **Screenshot:**
 
-![Administrators Group](assets/day-01/01-administrators-group.png)
+![Administrators Group](assets/01-administrators-group.png)
 
 ---
 
@@ -145,7 +145,7 @@ The account was created before the suspicious activity became apparent.
 
 However, its presence in the Administrators group made it important to investigate further.
 
-![Betti User Account Creation](assets/day-01/02-betti-account-created.png)
+![Betti User Account Creation](assets/02-betti-account-created.png)
 
 #### Finding 2: buzz
 
@@ -157,7 +157,7 @@ Initially, this account also appeared suspicious because it was newly created.
 
 However, I needed additional context before making that determination.
 
-![Buzz Account Creation](assets/day-01/03-buzz-account-created.png)
+![Buzz Account Creation](assets/03-buzz-account-created.png)
 
 #### Finding 3: holly
 
@@ -211,7 +211,7 @@ However, I didn't want to make a decision based on login events alone.
 
 I needed to understand the employees and their responsibilities.
 
-![Windows Security Event Viewer](assets/day-01/04-security-event-viewer.png)
+![Windows Security Event Viewer](assets/04-security-event-viewer.png)
 
 ---
 
@@ -229,7 +229,7 @@ This provided context for the newly created `buzz` account.
 
 It was a legitimate account associated with a new employee.
 
-![New Intern Notice](assets/day-01/05-new-intern-notice.png)
+![New Intern Notice](assets/05-new-intern-notice.png)
 
 **Notice 2: Backup Schedule**
 
@@ -241,7 +241,7 @@ This helped explain the scheduled backup activity around 2 AM.
 
 It was important not to mistake expected scheduled activity for malicious behaviour without additional evidence.
 
-![Backup Schedule Notice](assets/day-01/06-backup-notice.png)
+![Backup Schedule Notice](assets/06-backup-notice.png)
 
 **Notice 3: Administrator Account**
 
@@ -279,7 +279,7 @@ However, the internal email provided a legitimate explanation for it.
 
 It also helped explain why Vihari had created the Buzz and Holly accounts.
 
-![Employee of the Month Email](assets/day-01/07-vihari-employee-email.png)
+![Employee of the Month Email](assets/07-vihari-employee-email.png)
 
 ---
 
@@ -334,7 +334,7 @@ This prevented the account from being used for further authentication.
 
 The challenge confirmed that the account had been successfully locked out.
 
-![User Account Investigation](assets/day-01/08-local-users.png)
+![User Account Investigation](assets/08-local-users.png)
 
 ---
 
@@ -350,7 +350,7 @@ THM{b3tt1_d4ngs_l0ck3d_0ut}
 
 **Status: 🟢 LAB SOLVED**
 
-![Day 01 Completion](assets/day-01/09-challenge-completed.png)
+![Day 01 Completion](assets/09-challenge-completed.png)
 
 ---
 
