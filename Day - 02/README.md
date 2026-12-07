@@ -1,5 +1,5 @@
 <p align="center">
-  <img src="../assets/banner.png" alt="Advent of Cyber 2026 Banner" width="100%">
+  <img src="assets/banner.svg" alt="Advent of Cyber 2026 Banner" width="100%">
 </p>
 
 <h1 align="center">🎄 Advent of Cyber 2026 – Day 02</h1>
@@ -144,7 +144,7 @@ Passwords should be sufficiently long, unpredictable, and resistant to common gu
 ### Screenshot – Password Assessment
 
 <p align="center">
-  <img src="../assets/day-02/01-password-strength.png" alt="Password Strength Assessment" width="100%">
+  <img src="assets/01-password-strength.png" alt="Password Strength Assessment" width="100%">
   <br>
   <i>Identifying passwords that survive or get cracked during the password-strength assessment.</i>
 </p>
@@ -183,7 +183,7 @@ Combining these details revealed the password:
 **Identified Password:** `Bessie2015`
 
 <p align="center">
-  <img src="../assets/day-02/02-elf-jake-profile.png" alt="Elf Jake Social Media Profile" width="100%">
+  <img src="assets/02-elf-jake-profile.png" alt="Elf Jake Social Media Profile" width="100%">
   <br>
   <i>Analysing Jake's public profile to identify password clues.</i>
 </p>
@@ -202,7 +202,7 @@ Combining these details revealed:
 **Identified Password:** `Milo2019`
 
 <p align="center">
-  <img src="../assets/day-02/03-elf-priya-profile.png" alt="Elf Priya Social Media Profile" width="100%">
+  <img src="assets/03-elf-priya-profile.png" alt="Elf Priya Social Media Profile" width="100%">
   <br>
   <i>Using publicly available personal information to predict Priya's password.</i>
 </p>
@@ -221,7 +221,7 @@ This revealed the password:
 **Identified Password:** `Tom2011`
 
 <p align="center">
-  <img src="../assets/day-02/04-elf-tom-profile.png" alt="Elf Tom Social Media Profile" width="100%">
+  <img src="assets/04-elf-tom-profile.png" alt="Elf Tom Social Media Profile" width="100%">
   <br>
   <i>Identifying password clues from Tom's public profile.</i>
 </p>
@@ -285,7 +285,7 @@ I first tested the stolen password on MailBox.
 The application returned an incorrect-password message.
 
 <p align="center">
-  <img src="../assets/day-02/05-mailbox-stolen-credentials.png" alt="Testing Stolen Credentials on MailBox" width="100%">
+  <img src="assets/05-mailbox-stolen-credentials.png" alt="Testing Stolen Credentials on MailBox" width="100%">
   <br>
   <i>Initial login attempt using the stolen credentials on MailBox.</i>
 </p>
@@ -295,7 +295,7 @@ I then attempted the same credentials on Snapgram.
 The login attempt also returned an incorrect-password message.
 
 <p align="center">
-  <img src="../assets/day-02/06-snapgram-stolen-credentials.png" alt="Testing Stolen Credentials on Snapgram" width="100%">
+  <img src="assets/06-snapgram-stolen-credentials.png" alt="Testing Stolen Credentials on Snapgram" width="100%">
   <br>
   <i>Testing the same stolen password on another platform.</i>
 </p>
@@ -319,7 +319,7 @@ The findings were:
 | PizzaGo | ⚠️ Reused |
 
 <p align="center">
-  <img src="../assets/day-02/07-password-vault.png" alt="Elf Sam Password Vault" width="100%">
+  <img src="assets/07-password-vault.png" alt="Elf Sam Password Vault" width="100%">
   <br>
   <i>Password vault revealing reused passwords across multiple services.</i>
 </p>
@@ -341,7 +341,7 @@ In other words, compromising the primary email account can create opportunities 
 The mailbox interface demonstrated this concept:
 
 <p align="center">
-  <img src="../assets/day-02/09-mailbox-access.png" alt="Elf Sam MailBox Account" width="100%">
+  <img src="assets/09-mailbox-access.png" alt="Elf Sam MailBox Account" width="100%">
   <br>
   <i>Access to Elf Sam's mailbox and its potential impact on other accounts.</i>
 </p>
@@ -349,7 +349,7 @@ The mailbox interface demonstrated this concept:
 The challenge also demonstrated access to Sam's Snapgram account:
 
 <p align="center">
-  <img src="../assets/day-02/10-snapgram-account.png" alt="Elf Sam Snapgram Account" width="100%">
+  <img src="assets/10-snapgram-account.png" alt="Elf Sam Snapgram Account" width="100%">
   <br>
   <i>Sam's social media account and the information accessible after account compromise.</i>
 </p>
@@ -367,7 +367,7 @@ After the password was accepted, the application displayed a message confirming 
 The attacker still needed the additional verification code to proceed.
 
 <p align="center">
-  <img src="../assets/day-02/08-cloud-drive-mfa.png" alt="CloudDrive Multi-Factor Authentication" width="100%">
+  <img src="assets/08-cloud-drive-mfa.png" alt="CloudDrive Multi-Factor Authentication" width="100%">
   <br>
   <i>CloudDrive requesting an additional verification code after successful password authentication.</i>
 </p>
@@ -462,7 +462,7 @@ All three challenges were successfully completed.
 | The Spare Key | `THM{MFA_St0ps_Br34ch3s}` |
 
 <p align="center">
-  <img src="../assets/day-02/11-challenge-flags.png" alt="Day 02 Challenge Flags" width="100%">
+  <img src="assets/11-challenge-flags.png" alt="Day 02 Challenge Flags" width="100%">
   <br>
   <i>All three Day 02 challenge flags successfully submitted.</i>
 </p>
