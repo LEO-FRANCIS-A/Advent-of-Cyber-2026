@@ -1,7 +1,7 @@
 # 🎄 Advent of Cyber 2026 – Day 07: The GET Bandits
 
 <p align="center">
-  <img src="../assets/banner.png" alt="Advent of Cyber 2026 Banner" width="100%">
+  <img src="assets/banner.svg" alt="Advent of Cyber 2026 Banner" width="100%">
 </p>
 
 <p align="center">
@@ -334,7 +334,7 @@ https://10.10.87.42
 
 **Screenshot – DNS Resolution**
 
-![DNS Resolution](../assets/day-07/02-dns-resolution.png)
+![DNS Resolution](assets/02-dns-resolution.png)
 
 ---
 
@@ -394,7 +394,7 @@ The server successfully returns the phishing page with a `200 OK` status code.
 
 **Screenshot – HTTP Request and Response**
 
-![HTTP Request and Response](../assets/day-07/03-http-request-response.png)
+![HTTP Request and Response](assets/03-http-request-response.png)
 
 ---
 
@@ -452,7 +452,7 @@ This is how the attackers collect the information entered by employees.
 
 **Screenshot – Sensitive Information Exfiltration**
 
-![POST Request and Data Collection](../assets/day-07/04-post-data-exfiltration.png)
+![POST Request and Data Collection](assets/04-post-data-exfiltration.png)
 
 ---
 
