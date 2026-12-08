@@ -456,7 +456,7 @@ This is how the attackers collect the information entered by employees.
 
 ---
 
-### Screenshot 03 — TBFC Holiday Gift Portal
+**Screenshot — TBFC Holiday Gift Portal**
 
 ![Phishing Webiste](assets/01-html-source.png)
 The phishing website impersonates a legitimate TBFC Holiday Gift Portal, asking employees to confirm their details to claim a holiday gift.
