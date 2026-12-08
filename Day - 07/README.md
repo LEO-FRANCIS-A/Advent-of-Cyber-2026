@@ -190,7 +190,7 @@ This tells us that the collected information is submitted to the server using an
 
 **Screenshot – HTML Source Code Analysis**
 
-![HTML Source Code](../assets/day-07/01-html-source.png)
+![HTML Source Code](assets/03-http-request-response.png)
 
 ---
 
@@ -394,7 +394,7 @@ The server successfully returns the phishing page with a `200 OK` status code.
 
 **Screenshot – HTTP Request and Response**
 
-![HTTP Request and Response](assets/03-http-request-response.png)
+![HTTP Request and Response](assets/01-html-source.png)
 
 ---
 
