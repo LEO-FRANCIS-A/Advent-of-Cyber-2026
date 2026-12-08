@@ -5,7 +5,7 @@
 
 **Understanding Large Language Models, Next-Token Prediction & AI-Powered Security Analysis**
 
-![Advent of Cyber](../assets/banner.png)
+![Advent of Cyber](assets/banner.svg)
 
 ![Day](https://img.shields.io/badge/Day-06-red?style=for-the-badge)
 ![Platform](https://img.shields.io/badge/Platform-TryHackMe-212C42?style=for-the-badge&logo=tryhackme)
@@ -186,7 +186,7 @@ ELF generated a complete professional out-of-office email containing:
 
 **Screenshot — ELF Generating an Out-of-Office Email**
 
-![ELF Out of Office Response](../assets/day-06/elf-out-of-office.png)
+![ELF Out of Office Response](assets/elf-out-of-office.png)
 
 This experiment demonstrates how next-token prediction can produce coherent and naturally structured messages.
 
@@ -287,7 +287,7 @@ The complete phishing email was then copied and pasted into the conversation for
 
 **Screenshot — AIDE Phishing Analysis Workflow**
 
-![AIDE Email Analysis](../assets/day-06/aide-email-analysis.png)
+![AIDE Email Analysis](assets/aide-email-analysis.png)
 
 The objective of this experiment was to understand how an LLM can assist with identifying phishing characteristics and explaining suspicious email content.
 
@@ -336,7 +336,7 @@ The harbour also contains several important digital systems.
 
 **Screenshot — Understanding Wareville Harbour**
 
-![Wareville Harbour Research](../assets/day-06/harbour-overview.png)
+![Wareville Harbour Research](assets/harbour-overview.png)
 
 #### Stage 2 — Identifying Critical Services
 
@@ -360,7 +360,7 @@ AIDE identified the lighthouse sensor as the highest-priority system because its
 
 **Screenshot — Identifying Critical Harbour Services**
 
-![Critical Harbour Services](../assets/day-06/critical-services.png)
+![Critical Harbour Services](assets/critical-services.png)
 
 #### Stage 3 — Understanding Potential Attack Scenarios
 
@@ -405,7 +405,7 @@ Potential attack scenarios include:
 
 **Screenshot — Potential Attack Scenarios**
 
-![Harbour Attack Scenarios](../assets/day-06/attack-scenarios.png)
+![Harbour Attack Scenarios](assets/attack-scenarios.png)
 
 This investigation demonstrates how an LLM can help security professionals understand an unfamiliar environment and identify potential attack surfaces.
 
@@ -478,7 +478,8 @@ This enables password protection for the sensor.
 
 **Screenshot — Lighthouse Sensor Security Instructions**
 
-![Lighthouse Sensor Security](../assets/day-06/lighthouse-security.png)
+![Lighthouse Sensor Security](assets/lighthouse-security.png)
+![Lighthouse Flag](assets/flag.png)
 
 After completing these steps, the lighthouse sensor is configured to require authentication and generate an alarm when its configuration is modified.
 
