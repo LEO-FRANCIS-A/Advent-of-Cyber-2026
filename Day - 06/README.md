@@ -186,7 +186,7 @@ ELF generated a complete professional out-of-office email containing:
 
 **Screenshot — ELF Generating an Out-of-Office Email**
 
-![ELF Out of Office Response](assets/elf-out-of-office.png)
+![ELF Out of Office Response](assets/elf-out-of-offic.png)
 
 This experiment demonstrates how next-token prediction can produce coherent and naturally structured messages.
 
