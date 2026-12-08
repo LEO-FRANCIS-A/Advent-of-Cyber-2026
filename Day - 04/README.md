@@ -1,4 +1,6 @@
-![Advent of Cyber 2026 Banner](https://tryhackme.com/images/webp/aoc26/hero-house.webp)
+<p align="center">
+  <img src="screenshots/banner.svg" alt="Advent of Cyber 2026 Banner" width="100%">
+</p>
 
 # 🎄 Advent of Cyber 2026 – Day 04
 
