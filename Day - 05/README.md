@@ -1,5 +1,5 @@
 <p align="center">
-  <img src="../assets/banner.png" alt="Advent of Cyber 2026 Banner" width="100%">
+  <img src="assets/banner.svg" alt="Advent of Cyber 2026 Banner" width="100%">
 </p>
 
 <h1 align="center">🎄 Advent of Cyber 2026 – Day 05: Open Source Intelligence (OSINT) 🔎</h1>
@@ -96,7 +96,7 @@ The first article was particularly interesting because it described how resident
 
 ### Screenshot – Wareville Gazette Homepage
 
-![Wareville Gazette Homepage](../assets/day-05/01-gazette-homepage.png)
+![Wareville Gazette Homepage](assets/01-gazette-homepage.png)
 
 ### Security Observation
 
@@ -125,7 +125,7 @@ The information included:
 
 ### Screenshot – Gazette Employee Directory
 
-![Gazette Employee Directory](../assets/day-05/02-staff-directory.png)
+![Gazette Employee Directory](assets/02-staff-directory.png)
 
 ### Findings
 
@@ -170,7 +170,7 @@ Disallow: /archive/
 
 ### Screenshot – robots.txt
 
-![robots.txt](../assets/day-05/03-robots-txt.png)
+![robots.txt](assets/03-robots-txt.png)
 
 ### Understanding robots.txt
 
@@ -220,7 +220,7 @@ The profile also contained a short biography mentioning Jamie's work at the Gaze
 
 ### Screenshot – Contributor Archive
 
-![Contributor Archive](../assets/day-05/04-contributor-archive.png)
+![Contributor Archive](assets/04-contributor-archive.png)
 
 ### Security Observation
 
@@ -286,7 +286,7 @@ exiftool WarevilleGazetteAnnualReport2025.pdf
 
 ### Screenshot – PDF Metadata Analysis
 
-![ExifTool PDF Metadata](../assets/day-05/05-exiftool-metadata.png)
+![ExifTool PDF Metadata](assets/05-exiftool-metadata.png)
 
 ### Important Findings
 
@@ -345,7 +345,7 @@ The biography provided additional information about Jamie's professional backgro
 
 ### Screenshot – Username Identification
 
-![Username Identification in Contributor Archive](../assets/day-05/06-username-identification.png)
+![Username Identification in Contributor Archive](assets/06-username-identification.png)
 
 ### Intelligence Correlation
 
