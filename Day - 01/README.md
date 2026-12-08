@@ -2,7 +2,7 @@
 
 <div align="center">
 
-<img src="../assets/banner.svg" alt="Advent of Cyber 2026" width="100%">
+<img src="assets/banner.svg" alt="Advent of Cyber 2026" width="100%">
 
 ### 🎅 Advent of Cyber 2026 | Day 01
 
