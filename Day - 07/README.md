@@ -334,7 +334,7 @@ https://10.10.87.42
 
 **Screenshot – DNS Resolution**
 
-![DNS Resolution](assets/02-dns-resolution.png)
+![DNS Resolution](assets/02-dns-resolutionn.png)
 
 ---
 
@@ -394,7 +394,7 @@ The server successfully returns the phishing page with a `200 OK` status code.
 
 **Screenshot – HTTP Request and Response**
 
-![HTTP Request and Response](assets/01-html-source.png)
+![HTTP Request and Response](assets/03-http-request-responsee.png)
 
 ---
 
@@ -453,6 +453,25 @@ This is how the attackers collect the information entered by employees.
 **Screenshot – Sensitive Information Exfiltration**
 
 ![POST Request and Data Collection](assets/04-post-data-exfiltration.png)
+
+---
+
+### Screenshot 03 — TBFC Holiday Gift Portal
+
+![Phishing Webiste](assets/01-html-source.png)
+The phishing website impersonates a legitimate TBFC Holiday Gift Portal, asking employees to confirm their details to claim a holiday gift.
+
+The form collects several pieces of information, including the employee's full name, department, systems used daily, current system password, and the security tools used by their team.
+
+**Security Observation:**
+
+The most suspicious element is the request for the employee's current system password under the pretext of account verification. A legitimate HR portal should never request an employee's existing system password.
+
+The attackers use a convincing holiday-themed design to establish trust and encourage employees to submit sensitive information.
+
+Clicking the **Claim My Gift** button submits the collected information to the `/submit` endpoint using an HTTP POST request.
+
+This is a classic example of a phishing website designed to harvest credentials and gather sensitive organizational information.
 
 ---
 
