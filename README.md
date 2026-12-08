@@ -52,14 +52,14 @@ This repository documents that journey: exploring different security domains, so
 
 | Day | Challenge | Domain | Status | Write-up |
 |:---:|---|---|:---:|:---:|
-| **01** | Operating Systems | Fundamentals | ![](https://img.shields.io/badge/-Completed-165B33?style=flat-square) | Coming soon |
-| **02** | Password Security | Authentication | ![](https://img.shields.io/badge/-Completed-165B33?style=flat-square) | Coming soon |
-| **03** | Phishing Awareness | Social Engineering | ![](https://img.shields.io/badge/-In%20Progress-D9A21B?style=flat-square) | Coming soon |
-| **04** | Linux | Operating Systems | ![](https://img.shields.io/badge/-Locked-9B1C2C?style=flat-square) | — |
-| **05** | OSINT | Intelligence Gathering | ![](https://img.shields.io/badge/-Locked-9B1C2C?style=flat-square) | — |
-| **06** | AI Fundamentals | Artificial Intelligence | ![](https://img.shields.io/badge/-Locked-9B1C2C?style=flat-square) | — |
-| **07** | Web Fundamentals | Web Security | ![](https://img.shields.io/badge/-Locked-9B1C2C?style=flat-square) | — |
-| **08** | Web Security | Application Security | ![](https://img.shields.io/badge/-Locked-9B1C2C?style=flat-square) | — |
+| **01** | Operating Systems | Fundamentals | ![](https://img.shields.io/badge/-Completed-165B33?style=flat-square) | Completed |
+| **02** | Password Security | Authentication | ![](https://img.shields.io/badge/-Completed-165B33?style=flat-square) | Completed |
+| **03** | Phishing Awareness | Social Engineering | ![](https://img.shields.io/badge/-Completed-165B33?style=flat-square) | Completed |
+| **04** | Linux | Operating Systems | ![](https://img.shields.io/badge/-Completed-165B33?style=flat-square) | Completed |
+| **05** | OSINT | Intelligence Gathering | ![](https://img.shields.io/badge/-Completed-165B33?style=flat-square) | Completed |
+| **06** | LLM Fundamentals | Artificial Intelligence | ![](https://img.shields.io/badge/-Completed-165B33?style=flat-square) | Completed |
+| **07** | Web Fundamentals | Web Security | ![](https://img.shields.io/badge/-Completed-165B33?style=flat-square) | Completed |
+| **08** | Directory Brute-Forcing | Application Security | ![](https://img.shields.io/badge/-Completed-165B33?style=flat-square) | Completed |
 | **09** | Web Security | Application Security | ![](https://img.shields.io/badge/-Locked-9B1C2C?style=flat-square) | — |
 | **10** | Web Security | Application Security | ![](https://img.shields.io/badge/-Locked-9B1C2C?style=flat-square) | — |
 | **11** | AI Security | AI Security | ![](https://img.shields.io/badge/-Locked-9B1C2C?style=flat-square) | — |
