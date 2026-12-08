@@ -1,6 +1,6 @@
 <div align="center">
 
-<img src="../assets/banner.png" alt="Advent of Cyber 2026 Banner" width="100%">
+<img src="assets/banner.svg" alt="Advent of Cyber 2026 Banner" width="100%">
 
 # 🎄 Advent of Cyber 2026 — Day 08
 ## Directory Brute-Forcing: Finding Hidden Pages
@@ -59,7 +59,7 @@ The homepage displayed the Wareville Gazette, including its news articles, navig
 
 This did not prove that an admin page was absent. A web resource can exist on the server without being linked from the public homepage.
 
-![The Wareville Gazette homepage](../assets/day-08/06-gazette-homepage.png)
+![The Wareville Gazette homepage](assets/06-gazette-homepage.png)
 
 ### 2. Directory Enumeration with Gobuster
 
@@ -82,7 +82,7 @@ Gobuster requests each candidate path and reports responses that differ from the
 
 The scan identified `/admin` and returned **301**, indicating a redirect to `/admin/`. This revealed a staff-facing endpoint that was not linked from the homepage.
 
-![Gobuster directory enumeration results](../assets/day-08/05-gobuster-directory-enumeration.png)
+![Gobuster directory enumeration results](assets/05-gobuster-directory-enumeration.png)
 
 ### 3. Discovering the Admin Login Page
 
@@ -94,7 +94,7 @@ http://10.48.164.139/admin/
 
 The page presented The Wareville Gazette Staff Portal login form. Finding the endpoint exposed the login page, but it did not by itself grant access to the administrative functionality.
 
-![The Gazette staff login page](../assets/day-08/04-admin-login-page.png)
+![The Gazette staff login page](assets/04-admin-login-page.png)
 
 ### 4. Searching for Exposed Configuration Files
 
@@ -116,7 +116,7 @@ The scan discovered:
 
 A **200 OK** response indicated that the file was accessible through the web server.
 
-![Gobuster enumeration with the env extension](../assets/day-08/03-gobuster-env-enumeration.png)
+![Gobuster enumeration with the env extension](assets/03-gobuster-env-enumeration.png)
 
 ### 5. Inspecting the Exposed Configuration File
 
@@ -136,7 +136,7 @@ CMS_PASSWORD=Gazette2026!
 
 This was the critical security issue in the exercise: sensitive application credentials were stored in a file that could be requested without authentication.
 
-![Exposed config.env file](../assets/day-08/02-exposed-config-env.png)
+![Exposed config.env file](assets/02-exposed-config-env.png)
 
 ### 6. Accessing the Staff Dashboard
 
@@ -155,7 +155,7 @@ The dashboard also displayed the room's completion flag:
 THM{WEBSITE_HACKED001}
 ```
 
-![Authenticated Gazette admin dashboard and captured flag](../assets/day-08/01-gazette-admin-dashboard.png)
+![Authenticated Gazette admin dashboard and captured flag](assets/01-gazette-admin-dashboard.png)
 
 ---
 
