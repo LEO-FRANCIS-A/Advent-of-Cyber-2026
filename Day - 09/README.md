@@ -1,6 +1,6 @@
 <div align="center">
 
-<img src="../assets/banner.png" alt="Advent of Cyber 2026 Banner" width="100%">
+<img src="assets/banner.svg" alt="Advent of Cyber 2026 Banner" width="100%">
 
 # 🎄 Advent of Cyber 2026
 
@@ -84,7 +84,7 @@ After successfully logging in, we were redirected to McSkidy's subscriber accoun
 
 **Screenshot – Subscriber Login Page**
 
-![Subscriber Login](../assets/day-09/03-subscriber-login.png)
+![Subscriber Login](assets/03-subscriber-login.png)
 
 ---
 
@@ -124,7 +124,7 @@ This indicated that the application might be trusting user-controlled input with
 
 **Screenshot – McSkidy's Subscriber Account**
 
-![McSkidy Account](../assets/day-09/02-mcskidy-account.png)
+![McSkidy Account](assets/02-mcskidy-account.png)
 
 ---
 
@@ -193,7 +193,7 @@ Most importantly, the notes also contained the challenge flag.
 
 **Screenshot – Head of Security's Account and Captured Flag**
 
-![Flag Captured](../assets/day-09/01-flag-captured.png)
+![Flag Captured](assets/01-flag-captured.png)
 
 ### 🏁 Flag Captured
 
