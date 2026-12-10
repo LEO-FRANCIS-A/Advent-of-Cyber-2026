@@ -16,7 +16,7 @@ A hands-on write-up documenting Day 10 of TryHackMe's Advent of Cyber 2026, wher
 </div>
 
 <p align="center">
-  <img src="../assets/banner.png" alt="Advent of Cyber 2026 Banner" width="100%">
+  <img src="assets/banner.svg" alt="Advent of Cyber 2026 Banner" width="100%">
 </p>
 
 ---
@@ -55,7 +55,7 @@ The Bank of Wareville portal presents a username field and a password field. It 
 This panel makes it possible to observe how the application's input is incorporated into the query.
 
 <p align="center">
-  <img src="../assets/day-10/01-bank-login-portal.png" alt="Bank of Wareville admin login portal with SQL query preview" width="85%">
+  <img src="assets/01-bank-login-portal.png" alt="Bank of Wareville admin login portal with SQL query preview" width="85%">
 </p>
 
 ### 2. Understanding the Vulnerable Query
@@ -101,7 +101,7 @@ By using the SQL injection flaw in the login form, the authentication check can 
 The portal grants access to the Bank of Wareville admin dashboard, confirming that the login logic was successfully manipulated.
 
 <p align="center">
-  <img src="../assets/day-10/02-authentication-bypass-dashboard.png" alt="Successful authentication bypass and Bank of Wareville admin dashboard" width="90%">
+  <img src="assets/02-authentication-bypass-dashboard.png" alt="Successful authentication bypass and Bank of Wareville admin dashboard" width="90%">
 </p>
 
 ### 4. Capturing the Flag
@@ -139,7 +139,7 @@ cursor.execute(query, (username, password))
 With parameterised queries, the database treats the supplied values as data rather than executable SQL code. An input such as `' OR 1=1 --` is handled as a value instead of being interpreted as part of the query structure.
 
 <p align="center">
-  <img src="../assets/day-10/03-sql-injection-prevention.png" alt="Comparison of vulnerable SQL query construction and secure parameterised query" width="90%">
+  <img src="assets/03-sql-injection-prevention.png" alt="Comparison of vulnerable SQL query construction and secure parameterised query" width="90%">
 </p>
 
 ### Additional Security Recommendations
