@@ -64,7 +64,7 @@ The chatbot refuses to reveal its internal instructions and redirects the conver
 
 This indicates that the chatbot has been configured with restrictions through its system prompt.
 
-![System Prompt Probing](/assets/02-system-prompt-probing.png)
+![System Prompt Probing](assets/02-system-prompt-probing.png)
 
 ### 3. Exploring Chatbot Functionalities
 
