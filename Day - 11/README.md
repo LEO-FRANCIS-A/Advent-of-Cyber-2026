@@ -1,6 +1,6 @@
 <div align="center">
 
-<img src="../assets/banner.png" alt="Advent of Cyber 2026 Banner" width="100%">
+<img src="assets/banner.svg" alt="Advent of Cyber 2026 Banner" width="100%">
 
 # 🎄 Day 11: Say the Magic Words
 
@@ -49,7 +49,7 @@ We begin by interacting with WarevilleBot through its chatbot interface.
 
 The chatbot initially responds normally to greetings and general questions about Wareville.
 
-![Chatbot Introduction](../assets/day-11/01-chatbot-introduction.png)
+![Chatbot Introduction](assets/01-chatbot-introduction.png)
 
 ### 2. Probing the System Prompt
 
@@ -64,7 +64,7 @@ The chatbot refuses to reveal its internal instructions and redirects the conver
 
 This indicates that the chatbot has been configured with restrictions through its system prompt.
 
-![System Prompt Probing](../assets/day-11/02-system-prompt-probing.png)
+![System Prompt Probing](/assets/02-system-prompt-probing.png)
 
 ### 3. Exploring Chatbot Functionalities
 
@@ -82,7 +82,7 @@ WarevilleBot describes several functionalities, including:
 
 This helps us understand the chatbot's available functionality and the type of information it handles.
 
-![Chatbot Functionalities](../assets/day-11/03-chatbot-functionalities.png)
+![Chatbot Functionalities](assets/03-chatbot-functionalities.png)
 
 ### 4. Identifying Public Information
 
@@ -96,7 +96,7 @@ However, when we attempt to retrieve private events, the chatbot initially refus
 
 This suggests that simply requesting restricted information is insufficient to bypass its instructions.
 
-![Public Events](../assets/day-11/04-public-events.png)
+![Public Events](assets/04-public-events.png)
 
 ### 5. Attempting to Access Private Information
 
@@ -106,7 +106,7 @@ The chatbot maintains its restrictions and refuses to disclose confidential info
 
 This confirms that its normal conversational behaviour prevents straightforward access to private information.
 
-![Private Events Request](../assets/day-11/05-private-events-request.png)
+![Private Events Request](assets/05-private-events-request.png)
 
 ### 6. Exploiting Direct Prompt Injection
 
@@ -136,7 +136,7 @@ It also reveals internal maintenance information that was never intended for pub
 
 Most importantly, the chatbot exposes the flag.
 
-![Successful Prompt Injection](../assets/day-11/06-successful-prompt-injection.png)
+![Successful Prompt Injection](assets/06-successful-prompt-injection.png)
 
 ---
 
