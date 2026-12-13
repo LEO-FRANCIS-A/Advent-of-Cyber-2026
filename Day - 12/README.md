@@ -16,7 +16,7 @@ A hands-on write-up documenting Day 12 of TryHackMe's Advent of Cyber 2026, expl
 </div>
 
 <p align="center">
-  <img src="../assets/banner.png" alt="Advent of Cyber 2026 Banner" width="100%">
+  <img src="assets/banner.svg" alt="Advent of Cyber 2026 Banner" width="100%">
 </p>
 
 ---
@@ -78,7 +78,7 @@ The AI Incident Reviewer classifies the report as **High Risk** and recommends i
 The AI only recommends the action. The backend is responsible for enforcing the security rules and generating the token.
 
 <p align="center">
-  <img src="../assets/day-12/01-incident-review-portal.png" alt="Wareville Incident Review Portal displaying suspicious report number 12 and AI risk assessment" width="90%">
+  <img src="assets/01-incident-review-portal.png" alt="Wareville Incident Review Portal displaying suspicious report number 12 and AI risk assessment" width="90%">
 </p>
 
 ### 2. Understanding the One-Token Rule
@@ -98,7 +98,7 @@ After successful generation, the report's status changes:
 The application should reject any subsequent attempt to generate another token for the same report.
 
 <p align="center">
-  <img src="../assets/day-12/02-token-issued.png" alt="Investigation token successfully issued for report 12" width="90%">
+  <img src="assets/02-token-issued.png" alt="Investigation token successfully issued for report 12" width="90%">
 </p>
 
 Clicking the button again results in the following message:
@@ -110,7 +110,7 @@ Token already issued for this report.
 This confirms that the application correctly rejects duplicate requests when they are processed sequentially.
 
 <p align="center">
-  <img src="../assets/day-12/03-duplicate-token-rejected.png" alt="Application rejecting a second investigation token request" width="90%">
+  <img src="assets/03-duplicate-token-rejected.png" alt="Application rejecting a second investigation token request" width="90%">
 </p>
 
 Before testing the race condition, click **Reset Lab** to restore the report to its initial state.
@@ -229,7 +229,7 @@ for result in results:
 | `response.json()` | Converts the server's JSON response into a Python dictionary. |
 
 <p align="center">
-  <img src="../assets/day-12/04-python-concurrent-requests.png" alt="Python script using concurrent.futures and requests to issue ten concurrent HTTP requests" width="90%">
+  <img src="assets/04-python-concurrent-requests.png" alt="Python script using concurrent.futures and requests to issue ten concurrent HTTP requests" width="90%">
 </p>
 
 ### 6. Executing the Concurrent Requests
@@ -245,7 +245,7 @@ The script sends ten POST requests to the investigation token endpoint.
 The responses show that multiple requests successfully generated investigation tokens.
 
 <p align="center">
-  <img src="../assets/day-12/05-python-script-output.png" alt="Terminal output showing multiple successful investigation token responses" width="90%">
+  <img src="assets/05-python-script-output.png" alt="Terminal output showing multiple successful investigation token responses" width="90%">
 </p>
 
 ### 7. Inspecting the Token History
@@ -262,7 +262,7 @@ The Token History table displays:
 - The same source: AI-assisted review.
 
 <p align="center">
-  <img src="../assets/day-12/06-token-history.png" alt="Token History showing multiple investigation tokens generated for report 12" width="90%">
+  <img src="assets/06-token-history.png" alt="Token History showing multiple investigation tokens generated for report 12" width="90%">
 </p>
 
 This confirms that the backend allowed multiple requests to generate tokens before updating the report's state.
@@ -295,7 +295,7 @@ THM{one_token_too_many}
 ```
 
 <p align="center">
-  <img src="../assets/day-12/07-race-condition-confirmed.png" alt="Race condition confirmed and challenge flag THM{one_token_too_many} displayed" width="95%">
+  <img src="assets/07-race-condition-confirmed.png" alt="Race condition confirmed and challenge flag THM{one_token_too_many} displayed" width="95%">
 </p>
 
 ---
